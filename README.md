@@ -35,5 +35,5 @@ python dashboard_script.py
    Yes — ensured proper date formats and removed anomalies.
 
 ---
-**Author:** Your Name  
+**Author:** Harsh kumar  
 **Date:** 2025-08-15
