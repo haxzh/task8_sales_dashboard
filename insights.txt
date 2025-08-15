@@ -1,0 +1,5 @@
+Insights from Dashboard:
+1. South region recorded the highest sales overall.
+2. The category 'Technology' generated the largest share of sales.
+3. Sales peaked in Jan-2024 with total sales of $4226.01.
+4. Profit margins varied widely, with some months showing negative profits.
